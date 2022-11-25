@@ -13,4 +13,4 @@ There are examples of a positive test case for the registration form and test ca
 <img src="https://drive.google.com/file/d/1zP9XwHJl2r86cHAjhzYhCY1M9ZV7kuTM/view?usp=sharing">
 <img src="https://drive.google.com/file/d/15Y5i3uO6reUH_K5sK2g2q5PBRUDvOcye/view?usp=sharing">
 <img src="https://drive.google.com/file/d/14kkl3OnuFH3k8yoMa1elWjUOdgS1js-b/view?usp=sharing">
-![](https://ibb.co/dPVnhWN)
+![](https://aaaa.in.ua/catalog/view/theme/notaboo/image/no-taboo-footer.png)
