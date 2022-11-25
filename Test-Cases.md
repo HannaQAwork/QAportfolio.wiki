@@ -8,6 +8,11 @@ There are examples of a positive test case for the registration form and test ca
 ![](https://i.ibb.co/9b1RM8x/t1.png)
 ![](https://i.ibb.co/bQkCtMM/t2.png)
 ![](https://i.ibb.co/K7RgKP1/t3.png)
+
+
+
+
+
 ![](https://i.ibb.co/KmWdYBL/t4.png)
 ![](https://i.ibb.co/PMB0Z2Y/t5.png)
 ![](https://i.ibb.co/sPvXRsd/t6.png)
