@@ -5,7 +5,7 @@ Registration form
 https://github.com/HannaQAwork/QAportfolio/wiki/HTML-CSS-skills
 ***
 There are examples of a positive test case for the registration form and test cases for the "Full Name" input field.
-<img src="https://ibb.co/dPVnhWN">
+![](https://i.ibb.co/9b1RM8x/t1.png)
 <img src="https://drive.google.com/file/d/131xa-fSUGCjyPkxz_pp4Gfrd8OItim-W/view?usp=sharing">
 <img src="https://drive.google.com/file/d/1nnHDdZV8kxc71BBk0hjwG_qKjFkTeC7c/view?usp=sharing">
 <img src="https://drive.google.com/file/d/147pUF7IIzdrVtq8yjaMca6Iu4hJi4S-H/view?usp=sharing">
