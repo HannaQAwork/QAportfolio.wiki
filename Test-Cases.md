@@ -1,8 +1,6 @@
-UC and Description of editable input fields
-https://docs.google.com/document/d/100WA9h-aUoQ9dAhvXK_ZkIJH1QCsV9A4A_Dp5PEEJFQ/edit?usp=sharing
+[**UC and Description of editable input fields**](https://docs.google.com/document/d/100WA9h-aUoQ9dAhvXK_ZkIJH1QCsV9A4A_Dp5PEEJFQ/edit?usp=sharing)
 
-Registration form 
-https://github.com/HannaQAwork/QAportfolio/wiki/HTML-CSS-skills
+[**Registration form**](https://github.com/HannaQAwork/QAportfolio/wiki/HTML-CSS-skills)
 ***
 There are examples of a positive test case for the registration form and test cases for the "Full Name" input field.
 ![](https://i.ibb.co/9b1RM8x/t1.png)
