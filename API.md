@@ -1,7 +1,7 @@
-[API documentation](http://restful-booker.herokuapp.com/apidoc/index.html#api-Auth-CreateToken)
+[### API documentation](http://restful-booker.herokuapp.com/apidoc/index.html#api-Auth-CreateToken)
 
 ***
-**Requests:**
+### **Requests:**
 [POST](https://drive.google.com/file/d/18KuYUhlaTDlEpWKse0JSisGz8KiZ1_nY/view?usp=sharing)
 [GET](https://drive.google.com/file/d/1btp2witPkguxGY0YdJuC3gJgaDyXB43q/view?usp=sharing)
 [PUT](https://drive.google.com/file/d/1cYQCjdPnLsyFOLHCFn9f08tvIuxvMPwV/view?usp=sharing)
